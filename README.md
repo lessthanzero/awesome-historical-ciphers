@@ -59,6 +59,7 @@
 - **[Classical Cryptanalysis Python Scripts](https://github.com/jameslyons/python_cryptanalysis)** - Implementations of n-gram scoring, index of coincidence, and simulated annealing key solvers.
 - **[Index of Coincidence (IoC)](https://en.wikipedia.org/wiki/Index_of_coincidence)** - Foundational metric introduced by William F. Friedman in 1922 measuring the probability of identical letters in random draws from a ciphertext.
 - **[Shannon Unicity Distance ($U_0$)](https://en.wikipedia.org/wiki/Unicity_distance)** - Information-theoretic bound defining the minimum amount of ciphertext required to enable a unique single-key decryption without spurious decipherments.
+- **[Short Cipher Ledger](https://frostbyrne.github.io/short-cipher-ledger/)** - Power-calibrated audit of the Dorabella cipher and the Zodiac Z13 and Z32 ciphers: which cipher classes are excluded and with what power, replication of published structural findings with conditional nulls, a transcription concordance, claims ledgers and an in-browser claim checker. No decipherment claimed; code and data are open.
 
 ---
 
